@@ -1,173 +1,301 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nandhana | Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nandhana P Rajesh | Portfolio</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #f4f8fb;
-            color: #333;
-            line-height: 1.6;
-        }
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #263238;
+    line-height: 1.7;
+}
 
-        header {
-            background: #123b5d;
-            color: white;
-            text-align: center;
-            padding: 50px 20px;
-        }
+header {
+    background: #142d4e;
+    color: white;
+    padding: 18px;
+    text-align: center;
+}
 
-        header h1 {
-            font-size: 36px;
-            margin-bottom: 10px;
-        }
+header h2 {
+    font-size: 24px;
+}
 
-        nav {
-            background: #087e8b;
-            text-align: center;
-            padding: 15px;
-        }
+nav {
+    background: #087e8b;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 12px;
-            font-weight: bold;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+    font-size: 14px;
+}
 
-        section {
-            max-width: 900px;
-            margin: 30px auto;
-            padding: 25px;
-            background: white;
-            border-radius: 12px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
-        }
+.hero {
+    background: linear-gradient(135deg, #142d4e, #087e8b);
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
 
-        h2 {
-            color: #087e8b;
-            margin-bottom: 15px;
-        }
+.hero h1 {
+    font-size: 38px;
+    margin: 12px 0;
+}
 
-        .skills span {
-            display: inline-block;
-            background: #e0f3f5;
-            color: #087e8b;
-            padding: 8px 15px;
-            margin: 6px;
-            border-radius: 20px;
-        }
+.hero p {
+    font-size: 18px;
+}
 
-        .project {
-            background: #f4f8fb;
-            padding: 15px;
-            margin: 12px 0;
-            border-left: 4px solid #087e8b;
-            border-radius: 5px;
-        }
+.hero a {
+    display: inline-block;
+    margin-top: 25px;
+    background: white;
+    color: #087e8b;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
 
-        footer {
-            background: #123b5d;
-            color: white;
-            text-align: center;
-            padding: 20px;
-            margin-top: 30px;
-        }
+section {
+    max-width: 950px;
+    margin: 35px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
 
-        @media (max-width: 600px) {
-            header h1 {
-                font-size: 28px;
-            }
+h2 {
+    color: #087e8b;
+    margin-bottom: 20px;
+}
 
-            nav a {
-                display: inline-block;
-                margin: 5px;
-            }
+.card {
+    background: #f1f7f8;
+    padding: 20px;
+    margin: 15px 0;
+    border-left: 4px solid #087e8b;
+    border-radius: 8px;
+}
 
-            section {
-                margin: 20px 12px;
-            }
-        }
-    </style>
+.card h3 {
+    color: #142d4e;
+    margin-bottom: 8px;
+}
+
+.skills span {
+    display: inline-block;
+    background: #e0f3f5;
+    color: #087e8b;
+    padding: 10px 18px;
+    margin: 7px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.project a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #087e8b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.project a:hover {
+    text-decoration: underline;
+}
+
+#contact {
+    text-align: center;
+}
+
+#contact a {
+    color: #087e8b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer {
+    background: #142d4e;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+@media(max-width: 600px) {
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    section {
+        margin: 20px 12px;
+        padding: 22px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <h1>Nandhana Rajesh</h1>
-        <p>Computer Science Student | Aspiring Developer</p>
-    </header>
+<header>
+    <h2>Nandhana P Rajesh</h2>
+    <p>Personal Portfolio</p>
+</header>
 
-    <nav>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#hobbies">Hobbies</a>
-    </nav>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
 
-    <section id="about">
-        <h2>About Me</h2>
+<div class="hero" id="home">
+    <p>WELCOME TO MY PORTFOLIO</p>
+    <h1>Hi, I'm Nandhana P Rajesh</h1>
+    <p>Computer Science Student | Technology Enthusiast</p>
+    <p>Exploring Technology, Programming and Creative Ideas.</p>
+    <a href="#projects">Explore My Work</a>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate Computer Science student interested in
+        technology, programming and software development.
+        I enjoy learning new technologies, developing creative
+        solutions and exploring innovative ideas.
+        My goal is to continuously improve my technical skills
+        and grow as a developer.
+    </p>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+
+    <div class="card">
+        <h3>B.Sc. Computer Science</h3>
+        <p>Undergraduate Degree</p>
+    </div>
+
+    <div class="card">
+        <h3>Higher Secondary Education</h3>
+        <p>Plus Two</p>
+    </div>
+
+    <div class="card">
+        <h3>Secondary Education</h3>
+        <p>SSLC</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Java</span>
+        <span>Python</span>
+        <span>SQL</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My GitHub Projects</h2>
+
+    <div class="card project">
+        <h3>Cooking Blog</h3>
+        <p>A cooking blog website using semantic HTML elements.</p>
+        <a href="https://github.com/Nandhana-Rajesh/cooking-blog-html">
+        View Project →
+        </a>
+    </div>
+
+    <div class="card project">
+        <h3>Responsive Pricing Page</h3>
+        <p>A responsive pricing layout using HTML and CSS.</p>
+        <a href="https://github.com/Nandhana-Rajesh/responsive-pricing-css">
+        View Project →
+        </a>
+    </div>
+
+    <div class="card project">
+        <h3>Product Reorder SQL</h3>
+        <p>An SQL project to identify products that need restocking.</p>
+        <a href="https://github.com/Nandhana-Rajesh/product-reorder-sql">
+        View Project →
+        </a>
+    </div>
+
+    <div class="card project">
+        <h3>Meeting Notes Summarizer</h3>
+        <p>A structured AI prompt for organizing meeting notes.</p>
+        <a href="https://github.com/Nandhana-Rajesh/meeting-notes-prompt">
+        View Project →
+        </a>
+    </div>
+</section>
+
+<section>
+    <h2>Academic Projects</h2>
+
+    <div class="card">
+        <h3>Smile Care</h3>
         <p>
-            Hello! I am Nandhana Rajesh, a Computer Science student
-            interested in technology, programming, and web development.
-            I enjoy learning new skills and exploring innovative ideas.
+            Dental Clinic Appointment and Treatment Management System.
+            A web-based project for managing appointments and
+            treatment records.
         </p>
-    </section>
+    </div>
 
-    <section id="skills">
-        <h2>Technical Skills</h2>
-        <div class="skills">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-            <span>Python</span>
-            <span>Java</span>
-            <span>C Programming</span>
-            <span>SQL</span>
-        </div>
-    </section>
+    <div class="card">
+        <h3>Smart Traffic Prediction</h3>
+        <p>
+            An academic project focused on traffic prediction
+            using technology and data analysis.
+        </p>
+    </div>
+</section>
 
-    <section id="projects">
-        <h2>My Projects</h2>
+<section id="contact">
+    <h2>Get In Touch</h2>
+    <p>Thank you for visiting my portfolio!</p>
+    <p>GitHub:
+        <a href="https://github.com/Nandhana-Rajesh">
+        Visit My GitHub Profile
+        </a>
+    </p>
+</section>
 
-        <div class="project">
-            <h3>Cooking Blog</h3>
-            <p>A semantic HTML-based cooking blog website.</p>
-        </div>
-
-        <div class="project">
-            <h3>Responsive Pricing Page</h3>
-            <p>A responsive pricing page designed using HTML and CSS.</p>
-        </div>
-
-        <div class="project">
-            <h3>Product Reorder System</h3>
-            <p>An SQL query to identify products that need restocking.</p>
-        </div>
-
-        <div class="project">
-            <h3>AI Meeting Notes Summarizer</h3>
-            <p>A structured prompt to organize meeting notes.</p>
-        </div>
-    </section>
-
-    <section id="hobbies">
-        <h2>Hobbies & Interests</h2>
-        <p> Learning New Technologies, and Exploring AI.</p>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 Nandhana Rajesh | Personal Portfolio</p>
-    </footer>
+<footer>
+    <p>© 2026 Nandhana P Rajesh | Personal Portfolio</p>
+    <p>Designed with HTML and CSS</p>
+</footer>
 
 </body>
 </html>
