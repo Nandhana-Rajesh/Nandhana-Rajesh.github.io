@@ -3,9 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nandhana P Rajesh | Portfolio</title>
+
+<title>Nandhana P Rajesh | Personal Portfolio</title>
 
 <style>
+
 * {
     margin: 0;
     padding: 0;
@@ -14,287 +16,626 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #f5f7fb;
-    color: #263238;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #fffafa;
+    color: #333;
     line-height: 1.7;
 }
 
+/* HEADER */
+
 header {
-    background: #142d4e;
+    background: #a60000;
     color: white;
-    padding: 18px;
-    text-align: center;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-header h2 {
-    font-size: 24px;
+.logo {
+    font-size: 22px;
+    font-weight: bold;
 }
 
 nav {
-    background: #087e8b;
+    background: #800000;
     padding: 15px;
     text-align: center;
     position: sticky;
     top: 0;
+    z-index: 100;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 0 10px;
-    font-weight: bold;
+    margin: 0 12px;
     font-size: 14px;
+    font-weight: bold;
 }
 
+nav a:hover {
+    color: #ffcccc;
+}
+
+/* HOME */
+
 .hero {
-    background: linear-gradient(135deg, #142d4e, #087e8b);
+    min-height: 520px;
+    background: linear-gradient(135deg, #800000, #d62828);
     color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     text-align: center;
-    padding: 90px 20px;
+    padding: 60px 20px;
 }
 
 .hero h1 {
-    font-size: 38px;
-    margin: 12px 0;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    color: white;
+    font-size: 27px;
+    margin-bottom: 15px;
 }
 
 .hero p {
-    font-size: 18px;
+    max-width: 700px;
+    font-size: 17px;
 }
 
-.hero a {
+.hero-btn {
     display: inline-block;
     margin-top: 25px;
+    padding: 12px 28px;
     background: white;
-    color: #087e8b;
-    padding: 12px 25px;
-    border-radius: 25px;
+    color: #a60000;
     text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #ffcccc;
+    transform: translateY(-3px);
+}
+
+/* COMMON SECTION */
+
+section {
+    max-width: 1050px;
+    margin: 45px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(166,0,0,0.08);
+    scroll-margin-top: 75px;
+}
+
+.section-title {
+    color: #a60000;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    background: #d62828;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+
+/* ABOUT */
+
+.about-content {
+    text-align: center;
+    max-width: 800px;
+    margin: auto;
+    font-size: 17px;
+}
+
+.about-content p {
+    margin-bottom: 15px;
+}
+
+/* EDUCATION */
+
+.education-card {
+    border-left: 5px solid #b00020;
+    background: #fff5f5;
+    padding: 22px;
+    margin: 18px 0;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.education-card:hover {
+    transform: translateX(5px);
+}
+
+.education-card h3 {
+    color: #a60000;
+}
+
+.year {
+    color: #b00020;
     font-weight: bold;
 }
 
-section {
-    max-width: 950px;
-    margin: 35px auto;
-    padding: 30px;
-    background: white;
-    border-radius: 12px;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+/* SKILLS */
+
+.skill-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
 }
 
-h2 {
-    color: #087e8b;
-    margin-bottom: 20px;
+.skill {
+    background: #fff0f0;
+    color: #a60000;
+    border: 1px solid #e6a0a0;
+    padding: 13px 23px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
-.card {
-    background: #f1f7f8;
-    padding: 20px;
-    margin: 15px 0;
-    border-left: 4px solid #087e8b;
-    border-radius: 8px;
+.skill:hover {
+    background: #a60000;
+    color: white;
+    transform: translateY(-4px);
 }
 
-.card h3 {
-    color: #142d4e;
+/* SOFT SKILLS */
+
+.soft-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.soft-card {
+    background: #fff5f5;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    border-bottom: 4px solid #b00020;
+}
+
+.soft-card h3 {
+    color: #a60000;
+}
+
+/* PROJECTS */
+
+.project-card {
+    background: #fffafa;
+    border: 1px solid #f0caca;
+    padding: 23px;
+    margin: 18px 0;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(166,0,0,0.12);
+}
+
+.project-card h3 {
+    color: #a60000;
     margin-bottom: 8px;
 }
 
-.skills span {
+.project-btn {
     display: inline-block;
-    background: #e0f3f5;
-    color: #087e8b;
-    padding: 10px 18px;
-    margin: 7px;
-    border-radius: 20px;
-    font-weight: bold;
-}
-
-.project a {
-    display: inline-block;
-    margin-top: 10px;
-    color: #087e8b;
-    font-weight: bold;
+    margin-top: 12px;
+    background: #a60000;
+    color: white;
+    padding: 9px 20px;
     text-decoration: none;
+    border-radius: 5px;
 }
 
-.project a:hover {
-    text-decoration: underline;
+.project-btn:hover {
+    background: #800000;
 }
 
-#contact {
+/* CERTIFICATIONS */
+
+.certificate-card {
+    background: #fff5f5;
+    padding: 25px;
+    border-left: 5px solid #a60000;
+    border-radius: 8px;
     text-align: center;
 }
 
-#contact a {
-    color: #087e8b;
-    font-weight: bold;
-    text-decoration: none;
+/* CONTACT */
+
+.contact-box {
+    text-align: center;
 }
+
+.contact-box p {
+    margin: 12px;
+    font-size: 17px;
+}
+
+.contact-btn {
+    display: inline-block;
+    background: #a60000;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 15px;
+}
+
+/* FOOTER */
 
 footer {
-    background: #142d4e;
+    background: #800000;
     color: white;
     text-align: center;
-    padding: 22px;
+    padding: 25px;
+    margin-top: 40px;
 }
 
-@media(max-width: 600px) {
-    .hero h1 {
-        font-size: 29px;
+/* RESPONSIVE */
+
+@media(max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    nav {
+        padding: 10px 5px;
     }
 
     nav a {
         display: inline-block;
-        margin: 5px;
+        margin: 6px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero h2 {
+        font-size: 21px;
+    }
+
+    .hero p {
+        font-size: 15px;
     }
 
     section {
-        margin: 20px 12px;
+        margin: 22px 12px;
         padding: 22px;
     }
+
+    .section-title {
+        font-size: 25px;
+    }
+
+    .soft-container {
+        grid-template-columns: 1fr;
+    }
 }
+
 </style>
 </head>
 
 <body>
 
 <header>
-    <h2>Nandhana P Rajesh</h2>
-    <p>Personal Portfolio</p>
+    <div class="logo">Nandhana P Rajesh</div>
+    <div>My Personal Portfolio</div>
 </header>
 
 <nav>
     <a href="#home">Home</a>
-    <a href="#about">About</a>
+    <a href="#about">About Me</a>
     <a href="#education">Education</a>
     <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
+    <a href="#softskills">Soft Skills</a>
+    <a href="#projects">GitHub Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#certifications">Certifications</a>
     <a href="#contact">Contact</a>
 </nav>
 
+<!-- 1 HOME -->
+
 <div class="hero" id="home">
-    <p>WELCOME TO MY PORTFOLIO</p>
-    <h1>Hi, I'm Nandhana P Rajesh</h1>
-    <p>Computer Science Student | Technology Enthusiast</p>
-    <p>Exploring Technology, Programming and Creative Ideas.</p>
-    <a href="#projects">Explore My Work</a>
+
+    <h1>Welcome To My Portfolio</h1>
+
+    <h2>Hello 👋 I am Nandhana P Rajesh</h2>
+
+    <h3>Undergraduate Degree Student</h3>
+
+    <p>
+        Welcome to my personal portfolio! I am a Computer Science
+        student passionate about technology, programming and
+        innovation. I enjoy exploring new ideas, developing my
+        technical knowledge and creating meaningful digital
+        experiences. I believe every new skill is an opportunity
+        to grow and every challenge is a chance to learn.
+    </p>
+
+    <a href="#about" class="hero-btn">Discover More</a>
+
 </div>
 
+<!-- 2 ABOUT -->
+
 <section id="about">
-    <h2>About Me</h2>
-    <p>
-        I am a passionate Computer Science student interested in
-        technology, programming and software development.
-        I enjoy learning new technologies, developing creative
-        solutions and exploring innovative ideas.
-        My goal is to continuously improve my technical skills
-        and grow as a developer.
-    </p>
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-content">
+
+        <p>
+            Hello! My name is <b>Nandhana P Rajesh</b>.
+            I am currently pursuing my undergraduate degree in
+            <b>B.Sc. Computer Science</b> at
+            <b>Assumption College, Changanassery</b>,
+            affiliated with <b>Mahatma Gandhi University</b>.
+        </p>
+
+        <p>
+            I am enthusiastic about the world of technology and
+            always interested in learning new things. My interests
+            include web development, artificial intelligence,
+            machine learning and data science.
+        </p>
+
+        <p>
+            I enjoy combining creativity with technical knowledge
+            to explore innovative solutions. I believe in continuous
+            learning, teamwork and improving myself through
+            practical experiences.
+        </p>
+
+        <p>
+            My goal is to build a successful career in the
+            technology field and become a skilled professional
+            who can contribute to meaningful projects.
+        </p>
+
+    </div>
+
 </section>
+
+<!-- 3 EDUCATION -->
 
 <section id="education">
-    <h2>Education</h2>
 
-    <div class="card">
-        <h3>B.Sc. Computer Science</h3>
-        <p>Undergraduate Degree</p>
+    <h2 class="section-title">My Education</h2>
+
+    <div class="education-card">
+        <h3>Undergraduate Degree</h3>
+        <p>B.Sc. Computer Science</p>
+        <p>Assumption College, Changanassery</p>
+        <p>Mahatma Gandhi University</p>
+        <p class="year">Currently Pursuing</p>
     </div>
 
-    <div class="card">
+    <div class="education-card">
         <h3>Higher Secondary Education</h3>
-        <p>Plus Two</p>
+        <p>Baker Memorial Girls Higher Secondary School, Kottayam</p>
+        <p class="year">Completed: 2024</p>
     </div>
 
-    <div class="card">
-        <h3>Secondary Education</h3>
-        <p>SSLC</p>
+    <div class="education-card">
+        <h3>Secondary Education (SSLC)</h3>
+        <p>St. Paul's Public School, Pallom</p>
+        <p class="year">Completed: 2022</p>
     </div>
+
 </section>
+
+<!-- 4 TECHNICAL SKILLS -->
 
 <section id="skills">
-    <h2>Technical Skills</h2>
-    <div class="skills">
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>JavaScript</span>
-        <span>Java</span>
-        <span>Python</span>
-        <span>SQL</span>
+
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skill-container">
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">Python</span>
+        <span class="skill">C Programming</span>
+        <span class="skill">Java</span>
+        <span class="skill">SQL</span>
+        <span class="skill">DBMS</span>
+        <span class="skill">Artificial Intelligence</span>
+        <span class="skill">Machine Learning</span>
+        <span class="skill">Data Science</span>
     </div>
+
 </section>
+
+<!-- 5 SOFT SKILLS -->
+
+<section id="softskills">
+
+    <h2 class="section-title">Soft Skills</h2>
+
+    <div class="soft-container">
+
+        <div class="soft-card">
+            <h3>Communication</h3>
+            <p>Sharing ideas clearly and effectively.</p>
+        </div>
+
+        <div class="soft-card">
+            <h3>Teamwork</h3>
+            <p>Working together and supporting team goals.</p>
+        </div>
+
+        <div class="soft-card">
+            <h3>Time Management</h3>
+            <p>Organizing tasks and managing time effectively.</p>
+        </div>
+
+        <div class="soft-card">
+            <h3>Problem Solving</h3>
+            <p>Thinking creatively to find solutions.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- 6 GITHUB PROJECTS -->
 
 <section id="projects">
-    <h2>My GitHub Projects</h2>
 
-    <div class="card project">
-        <h3>Cooking Blog</h3>
-        <p>A cooking blog website using semantic HTML elements.</p>
-        <a href="https://github.com/Nandhana-Rajesh/cooking-blog-html">
-        View Project →
-        </a>
+    <h2 class="section-title">My GitHub Projects</h2>
+
+    <div class="project-card">
+        <h3>Cooking Blog – Semantic HTML</h3>
+        <p>
+            A cooking blog webpage developed using semantic HTML
+            elements to improve accessibility and content structure.
+        </p>
+        <a class="project-btn"
+        href="https://github.com/Nandhana-Rajesh/cooking-blog-html"
+        target="_blank">Visit Project</a>
     </div>
 
-    <div class="card project">
+    <div class="project-card">
         <h3>Responsive Pricing Page</h3>
-        <p>A responsive pricing layout using HTML and CSS.</p>
-        <a href="https://github.com/Nandhana-Rajesh/responsive-pricing-css">
-        View Project →
-        </a>
+        <p>
+            A responsive pricing page created using HTML and CSS.
+            It includes flexible pricing cards for different
+            screen sizes.
+        </p>
+        <a class="project-btn"
+        href="https://github.com/Nandhana-Rajesh/responsive-pricing-css"
+        target="_blank">Visit Project</a>
     </div>
 
-    <div class="card project">
+    <div class="project-card">
         <h3>Product Reorder SQL</h3>
-        <p>An SQL project to identify products that need restocking.</p>
-        <a href="https://github.com/Nandhana-Rajesh/product-reorder-sql">
-        View Project →
-        </a>
+        <p>
+            An SQL project that identifies active products
+            with stock quantities below their reorder levels.
+        </p>
+        <a class="project-btn"
+        href="https://github.com/Nandhana-Rajesh/product-reorder-sql"
+        target="_blank">Visit Project</a>
     </div>
 
-    <div class="card project">
-        <h3>Meeting Notes Summarizer</h3>
-        <p>A structured AI prompt for organizing meeting notes.</p>
-        <a href="https://github.com/Nandhana-Rajesh/meeting-notes-prompt">
-        View Project →
-        </a>
+    <div class="project-card">
+        <h3>AI Meeting Notes Summarizer</h3>
+        <p>
+            A structured AI prompt designed to organize meeting
+            notes into decisions, open questions and action items.
+        </p>
+        <a class="project-btn"
+        href="https://github.com/Nandhana-Rajesh/meeting-notes-prompt"
+        target="_blank">Visit Project</a>
     </div>
+
 </section>
 
-<section>
-    <h2>Academic Projects</h2>
+<!-- 7 ACADEMIC PROJECTS -->
 
-    <div class="card">
+<section id="experience">
+
+    <h2 class="section-title">Academic Projects</h2>
+
+    <div class="project-card">
         <h3>Smile Care</h3>
         <p>
-            Dental Clinic Appointment and Treatment Management System.
-            A web-based project for managing appointments and
-            treatment records.
+            Dental Clinic Appointment and Treatment Management
+            System is a web-based academic project designed to
+            simplify dental appointment scheduling and treatment
+            record management. It aims to provide an organized
+            platform for patients and dental professionals.
         </p>
     </div>
 
-    <div class="card">
+    <div class="project-card">
         <h3>Smart Traffic Prediction</h3>
         <p>
-            An academic project focused on traffic prediction
-            using technology and data analysis.
+            Smart Traffic Prediction is an academic project
+            focused on using data and technology to understand
+            traffic patterns and predict traffic conditions.
+            The project explores how intelligent systems can
+            support better traffic management.
         </p>
     </div>
+
 </section>
 
+<!-- 8 CERTIFICATIONS -->
+
+<section id="certifications">
+
+    <h2 class="section-title">Certifications & Workshops</h2>
+
+    <div class="certificate-card">
+        <h3>Workshop Participation</h3>
+        <p>
+            Participated in a workshop to gain knowledge,
+            explore new concepts and improve technical skills.
+        </p>
+        <p><b>Workshop Name:</b> To be updated</p>
+    </div>
+
+</section>
+
+<!-- 9 CONTACT -->
+
 <section id="contact">
-    <h2>Get In Touch</h2>
-    <p>Thank you for visiting my portfolio!</p>
-    <p>GitHub:
-        <a href="https://github.com/Nandhana-Rajesh">
-        Visit My GitHub Profile
+
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact-box">
+
+        <p>
+            Thank you for visiting my portfolio!
+        </p>
+
+        <p>
+            Feel free to explore my projects and GitHub profile.
+        </p>
+
+        <a class="contact-btn"
+        href="https://github.com/Nandhana-Rajesh"
+        target="_blank">
+        Visit My GitHub Portfolio
         </a>
-    </p>
+
+    </div>
+
 </section>
 
 <footer>
-    <p>© 2026 Nandhana P Rajesh | Personal Portfolio</p>
-    <p>Designed with HTML and CSS</p>
+
+    <p>© 2026 Nandhana P Rajesh</p>
+    <p>Personal Portfolio | Designed with HTML & CSS</p>
+
 </footer>
 
 </body>
